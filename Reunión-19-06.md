@@ -1,0 +1,1 @@
+Encuentro para definir set de datos y repaso de consigna.
