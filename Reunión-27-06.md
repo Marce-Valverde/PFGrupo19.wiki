@@ -1,0 +1,1 @@
+Reunión para revisar pendientes y avanzar con la presentación final.
